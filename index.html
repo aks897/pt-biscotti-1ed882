@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! ❤️</title>
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace; /* Developer vibe */
+            background-color: #282c34; /* Dark mode theme */
+            color: #61dafb; 
+            text-align: center;
+            padding: 50px 20px;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1.2em;
+            color: #abb2bf;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+        .gallery {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .gallery img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 3px solid #61dafb;
+            box-shadow: 0 4px 15px rgba(97, 218, 251, 0.3);
+            transition: transform 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.05); /* Slight zoom on hover */
+        }
+        .code-block {
+            background-color: #1e2227;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: left;
+            margin: 20px 0;
+            color: #98c379; /* Syntax highlighting color */
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <h1><span style="color: #c678dd;">function</span> <span style="color: #e5c07b;">celebrateBirthday</span>() {</h1>
+    
+    <div class="code-block">
+        <code>
+            <span style="color: #c678dd;">const</span> girlfriend = <span style="color: #98c379;">"The Most Amazing Person"</span>;<br>
+            <span style="color: #c678dd;">let</span> myLoveForYou = <span style="color: #d19a66;">Infinity</span>;<br><br>
+            <span style="color: #56b6c2;">console</span>.<span style="color: #61dafb;">log</span>(<span style="color: #98c379;">`Happy Birthday to my favorite bug-free feature! ❤️`</span>);
+        </code>
+    </div>
+
+    <p>Happy Birthday! Writing code is great, but writing our story is my favorite thing to do. Here are a few of my favorite memories with you.</p>
+
+    <div class="gallery">
+        <img src="image1.jpg" alt="Memory 1">
+        <img src="image2.jpg" alt="Memory 2">
+        <img src="image3.jpg" alt="Memory 3">
+    </div>
+
+    <h1 style="margin-top: 30px;">}</h1>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+        window.onload = function() {
+            var duration = 3 * 1000; // 3 seconds of confetti
+            var end = Date.now() + duration;
+
+            (function frame() {
+                confetti({
+                    particleCount: 5,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 },
+                    colors: ['#61dafb', '#c678dd', '#e5c07b', '#ff7ebd']
+                });
+                confetti({
+                    particleCount: 5,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 },
+                    colors: ['#61dafb', '#c678dd', '#e5c07b', '#ff7ebd']
+                });
+
+                if (Date.now() < end) {
+                    requestAnimationFrame(frame);
+                }
+            }());
+        };
+    </script>
+</body>
+</html>
